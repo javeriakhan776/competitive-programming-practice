@@ -9,3 +9,71 @@ New solutions are synced automatically by [SolveBase](https://solvebase.dev/) wh
 - `leetcode/<topic>/` – LeetCode problems, grouped by topic
 - `cses/<section>/` – CSES Problem Set, grouped by section
 - `codeforces/<rating>/` – Codeforces problems, grouped by rating
+
+---
+
+<!-- cf-sync -->
+# Competitive Programming Solutions
+
+Synced automatically by SolveBase.
+
+**Total solved: 3**
+
+## Codeforces
+
+Solutions by [giligumpa](https://codeforces.com/profile/giligumpa), organized by difficulty rating.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## LeetCode
+
+Solutions organized by primary topic folder.
+
+**Solved: 3**
+
+| Topic | Solved |
+| --- | --- |
+| [binary-search](./leetcode/binary-search) | 1 |
+| [hash-table](./leetcode/hash-table) | 2 |
+
+
+## CSES
+
+Solutions from the CSES Problem Set, organized by section.
+
+**Solved: 0**
+
+| Section | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## CodeChef
+
+Solutions organized by difficulty rating.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## GeeksforGeeks
+
+Solutions organized by difficulty level.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
+
+
+_Last updated: 2026-12-04_
+<!-- /cf-sync -->
