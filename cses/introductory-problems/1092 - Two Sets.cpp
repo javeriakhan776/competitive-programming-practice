@@ -2,10 +2,10 @@
 using namespace std;
 int main()
 {
-    long long n;
+    int n;
     cin >> n;
 
-    long long y = (n*(n+1))/2;
+    long long y = (1LL*n*(n+1))/2;
     if(y % 2 != 0)
     {
         cout << "NO";
