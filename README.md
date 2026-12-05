@@ -17,7 +17,7 @@ New solutions are synced automatically by [SolveBase](https://solvebase.dev/) wh
 
 Synced automatically by SolveBase.
 
-**Total solved: 5**
+**Total solved: 6**
 
 ## Codeforces
 
@@ -46,10 +46,11 @@ Solutions organized by primary topic folder.
 
 Solutions from the CSES Problem Set, organized by section.
 
-**Solved: 1**
+**Solved: 2**
 
 | Section | Solved |
 | --- | --- |
+| [introductory-problems](./cses/introductory-problems) | 1 |
 | [sorting-and-searching](./cses/sorting-and-searching) | 1 |
 
 
