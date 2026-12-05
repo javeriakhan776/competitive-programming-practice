@@ -6,24 +6,21 @@ int main()
     cin >> n;
 
     set<int> s1;
-    set<int> s2;
 
-    for(int i=1; i<=n; i++)
-        s2.insert(i);
-    
-    n--;
+    int n_copy = n;
+
+    n_copy--;
     int j;
-    while(n--)
+    while(n_copy--)
     {
         cin >> j;
         s1.insert(j);
     }
 
-    for(int p: s1)
-    {
-        s2.erase(p);
-    }
-
-    for(int p: s2)
-        cout << p;
+    for(int i=1; i<=n; i++)
+        if(s1.find(i)==s1.end())
+        {
+            cout << i;
+            break;
+        }
 }
