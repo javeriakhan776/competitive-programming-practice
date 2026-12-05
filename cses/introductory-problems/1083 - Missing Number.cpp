@@ -5,22 +5,16 @@ int main()
     int n;
     cin >> n;
 
-    set<int> s1;
+    int64_t expected_sum = (1LL*n*(n+1))/2;
+    int64_t actual_sum = 0;
 
-    int n_copy = n;
-
-    n_copy--;
+    n--;
     int j;
-    while(n_copy--)
+    while(n--)
     {
         cin >> j;
-        s1.insert(j);
+        actual_sum+=j;
     }
 
-    for(int i=1; i<=n; i++)
-        if(s1.find(i)==s1.end())
-        {
-            cout << i;
-            break;
-        }
+    cout << (expected_sum - actual_sum);
 }
