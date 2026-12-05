@@ -13,9 +13,5 @@ int main()
         s.insert(j);
     }
     
-    int count = 0;
-    for(int p: s)
-        count++;
-
-    cout << count;
+    cout << s.size();
 }
